@@ -1,13 +1,6 @@
 import { promises as fs } from "fs";
 import path from "path";
-
-export type GenerationResult = {
-  longFormPost: string;
-  shortPosts: string[];
-  hooks: string[];
-  titles: string[];
-  ctas: string[];
-};
+import { GenerationResult, SectionTarget, TonePreset } from "@/lib/generation";
 
 export type HistoryEntry = {
   id: string;
@@ -16,6 +9,9 @@ export type HistoryEntry = {
     idea: string;
     audience?: string;
     tone?: string;
+    preset?: TonePreset;
+    action?: "generate" | "remix";
+    sectionTarget?: SectionTarget;
   };
   result: GenerationResult;
 };
