@@ -1,0 +1,16 @@
+{
+  "id": "network.themajestic.signalforge",
+  "title": "SignalForge",
+  "author": "TheMajesticNetwork",
+  "description": "Generate long-form and short-form social content from one idea using Anthropic.",
+  "tagline": "Forge high-converting social content fast",
+  "version": "0.1.0",
+  "healthCheckPath": "/api/health",
+  "httpPort": 3000,
+  "manifestVersion": 2,
+  "website": "https://github.com/TheMajesticNetwork/signalforge",
+  "addons": {
+    "localstorage": {}
+  },
+  "memoryLimit": 536870912
+}
